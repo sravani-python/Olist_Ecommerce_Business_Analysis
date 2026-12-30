@@ -98,3 +98,10 @@ Author
 B.Tech Electronics and Communication Engineering Student
 
 Project: Olist E-Commerce Business Analysis
+## Dashboard Preview
+
+### Business Overview
+![Business Overview](dashboard_overview.png)
+
+### Business Insights
+![Business Insights](business_insights.png)
