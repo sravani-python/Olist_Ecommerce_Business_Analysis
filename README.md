@@ -105,3 +105,8 @@ Project: Olist E-Commerce Business Analysis
 
 ### Business Insights
 ![Business Insights](business_insights.png)
+## Dataset Source
+
+Dataset: Brazilian E-Commerce Public Dataset by Olist
+
+Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
